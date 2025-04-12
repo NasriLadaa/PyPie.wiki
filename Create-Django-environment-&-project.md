@@ -42,3 +42,14 @@
 1. Static Files:        {% load static %}
 2. Form Submission:   {% csrf_token %}
 
+* Install mysql community and mysql workbench in order to move the project to mysl instead of sqlite. install inside environment and modify setting.py file.
+`pip install mysql`
+
+* Database stagging step (convert py code to actual pure sql query through ORM)
+`py mange.py makemigrations`
+
+* Execute the changes into DB
+`py mange.py migrate`
+
+* For py shell scripting 
+`py mange.py shell`
