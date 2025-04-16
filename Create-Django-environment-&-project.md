@@ -45,7 +45,7 @@
 * Install mysql community and mysql workbench in order to move the project to mysl instead of sqlite. install inside environment and modify setting.py file.
 `pip install mysql`
 
-* Database stagging step (convert py code to actual pure sql query through ORM)
+* Database stagging step (convert py code to an actual pure sql query through ORM)
 `py mange.py makemigrations`
 
 * Execute the changes into DB
@@ -53,3 +53,18 @@
 
 * For py shell scripting 
 `py mange.py shell`
+
+Create username and password for /admin, do the following steps:
+* Activate the environment 
+* Navigate to project manage.py file
+* Run the following command `python mange.py createsuperuser`
+* Then file the username, password and email.
+* Navigate to http://localhost:8000/admin and login to the Django administration. 
+* In admin.py add the following line.
+
+<pre>
+from django.contrib import admin
+from .models import User
+
+admin.site.register(User)
+</pre>
