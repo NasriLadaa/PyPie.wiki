@@ -1,9 +1,13 @@
 
 
 ## 1. Create virtual environment, activate it, then install Django inside it
-	python -m venv djangoPy3Env
-	call djangoPy3Env\Scripts\activate 
-	pip install Django==2.2.4
+<pre>python -m venv djangoPy3Env
+call djangoPy3Env\Scripts\activate 
+pip install Django==2.2.4
+pip install mysql
+pip install bcrypt
+</pre>
+
 
 ## 2. Create your project in some directories, then go to the project folder, as follows:
 	django-admin startproject your_project_name_here
