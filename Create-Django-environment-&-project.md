@@ -50,10 +50,10 @@ pip install bcrypt
 `pip install mysql`
 
 * Database stagging step (convert py code to an actual pure sql query through ORM)
-`py mange.py makemigrations`
+`py manage.py makemigrations`
 
 * Execute the changes into DB
-`py mange.py migrate`
+`py manage.py migrate`
 
 * For py shell scripting 
-`py mange.py shell`
+`py manage.py shell`
