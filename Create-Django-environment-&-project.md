@@ -2,7 +2,7 @@
 
 ## 1. Create virtual environment, activate it, then install Django inside it
 <pre>python -m venv djangoPy3Env
-call djangoPy3Env\Scripts\activate
+call djangoPy3Env\Scripts\activate (use source instead of call, if you are using gitbash)
 pip install Django==2.2.4
 pip install mysql
 pip install bcrypt
@@ -14,7 +14,7 @@ pip install bcrypt
 	cd your_project directory
 
 ## 3. Run the server using the following command then open it in the browser: 
-	python manage.py runserver
+	py manage.py runserver
 	http://127.0.0.1:8000/
 
 ## 4. For every app we want to add to our project, we'll do the following:
@@ -38,7 +38,7 @@ pip install bcrypt
     	    return HttpResponse("this is the equivalent of @app.route('/')!")
 
 ## 8. Run Server
-     python manage.py runserver
+     py manage.py runserver
 
 
 ## Notes: 
