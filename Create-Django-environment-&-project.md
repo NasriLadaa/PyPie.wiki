@@ -2,7 +2,7 @@
 
 ## 1. Create virtual environment, activate it, then install Django inside it
 <pre>python -m venv djangoPy3Env
-call djangoPy3Env\Scripts\activate 
+call djangoPy3Env\Scripts\activate
 pip install Django==2.2.4
 pip install mysql
 pip install bcrypt
@@ -18,7 +18,7 @@ pip install bcrypt
 	http://127.0.0.1:8000/
 
 ## 4. For every app we want to add to our project, we'll do the following:
-	your_project_name_here> python manage.py startapp your_app_name_here
+	your_project_name_here> py manage.py startapp your_app_name_here
 
 ## 5. For file settings.py, add the App to the  INSTALLED_APPS dictionary as follows:
 	INSTALLED_APPS  = [       'your_app_name_here', 
